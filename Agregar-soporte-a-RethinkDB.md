@@ -19,3 +19,5 @@ EOF
 echo "${RETHINK}" >> /etc/rethinkdb/instances.d/instance1.conf
 /etc/init.d/rethinkdb start
 ```
+
+Para más info [clic aquí](http://rethinkdb.com/docs/install/ubuntu/).
